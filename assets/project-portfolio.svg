@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <rect width="1280" height="800" fill="#0B0B0C"/>
+  <!-- Outer Editorial Frame -->
+  <rect x="64" y="64" width="1152" height="672" fill="#F2EFE9"/>
+  <line x1="64" y1="128" x2="1216" y2="128" stroke="#0D0E0E" stroke-opacity="0.16"/>
+  <text x="102" y="103" font-family="monospace" font-size="12" fill="#0D0E0E" font-weight="700">ARJUN RAO STUDIO</text>
+  <text x="640" y="103" text-anchor="middle" font-family="monospace" font-size="11" fill="#0D0E0E" opacity="0.5">VISUAL ARCHIVE 2022–2026</text>
+  <text x="1178" y="103" text-anchor="end" font-family="monospace" font-size="12" fill="#FF4422" font-weight="700">BOOK SHOOT ↗</text>
+
+  <!-- Big Editorial Headline -->
+  <text x="102" y="256" font-family="Georgia, serif" font-style="italic" font-size="108" fill="#0D0E0E">Light</text>
+  <text x="366" y="256" font-family="sans-serif" font-weight="800" font-size="88" fill="#0D0E0E">&amp; SHADOW.</text>
+
+  <!-- Contrast Photography Plates -->
+  <rect x="102" y="302" width="420" height="368" fill="#0D0E0E"/>
+  <!-- Minimalist Monochrome Sun/Horizon Art -->
+  <circle cx="312" cy="462" r="96" fill="#F2EFE9"/>
+  <rect x="102" y="510" width="420" height="160" fill="#1C1C1E"/>
+  <polygon points="102,670 312,486 522,670" fill="#0D0E0E"/>
+  <text x="122" y="334" font-family="monospace" font-size="11" fill="#F2EFE9" opacity="0.7">PLATE 01 — CHENNAI</text>
+
+  <rect x="556" y="302" width="290" height="248" fill="#D5CEC2"/>
+  <rect x="614" y="352" width="174" height="148" fill="#0D0E0E"/>
+  <circle cx="701" cy="426" r="40" fill="#FF4422"/>
+  <text x="556" y="588" font-family="sans-serif" font-weight="700" font-size="22" fill="#0D0E0E">Monochrome</text>
+  <text x="556" y="616" font-family="sans-serif" font-weight="700" font-size="22" fill="#0D0E0E">Editorial Series</text>
+  <text x="556" y="648" font-family="monospace" font-size="11" fill="#0D0E0E" opacity="0.6">0.6s LOAD TIME  •  60 FPS</text>
+
+  <rect x="880" y="302" width="298" height="368" fill="#1A1A1A"/>
+  <line x1="880" y1="420" x2="1178" y2="332" stroke="#F2EFE9" stroke-width="2" opacity="0.5"/>
+  <line x1="880" y1="480" x2="1178" y2="392" stroke="#F2EFE9" stroke-width="2" opacity="0.35"/>
+  <line x1="880" y1="540" x2="1178" y2="452" stroke="#FF4422" stroke-width="3"/>
+  <text x="904" y="640" font-family="monospace" font-size="11" fill="#F2EFE9" opacity="0.65">PLATE 03 — ARCHITECTURAL</text>
+</svg>

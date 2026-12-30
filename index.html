@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ZEPHLIN is a technology company that designs and engineers bespoke websites, e-commerce platforms, portfolios, landing pages, and custom web applications for businesses, startups, entrepreneurs, and individuals." />
+  <title>ZEPHLIN — Precision Web Engineering &amp; Digital Foundry</title>
+
+  <!-- Editorial & Technical Font Pairing -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230D0E0E'/%3E%3Cpath d='M16 18h32L24 46h24' fill='none' stroke='%23FF4422' stroke-width='6' stroke-linecap='square'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- Architectural Shutter Intro Preloader -->
+  <div class="intro-loader" id="introLoader" aria-hidden="true">
+    <div class="loader-panel loader-top"></div>
+    <div class="loader-panel loader-bottom"></div>
+    <div class="loader-content mono">
+      <div class="loader-brand">ZEPHLIN</div>
+      <div class="loader-progress-wrap">
+        <div class="loader-bar" id="loaderBar"></div>
+      </div>
+      <div class="loader-meta">
+        <span>INITIALIZING FOUNDRY</span>
+        <span id="loaderCount">000%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Magnetic Cursor (Desktop) -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true">
+    <span class="cursor-pill-dot" aria-hidden="true"></span>
+    <span class="cursor-label" id="cursorLabel"></span>
+    <span class="cursor-pill-arrow" aria-hidden="true">↗</span>
+  </div>
+
+  <!-- Top Hairline Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Subtle Architectural Film Grain -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Fixed Minimal Top Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#home" class="brand-mark" aria-label="ZEPHLIN Home">
+        <span class="brand-glyph" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="22" height="22">
+            <rect x="1" y="1" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M7 8.5h14L9 19.5h12" fill="none" stroke="#FF4422" stroke-width="2.6" stroke-linecap="square"/>
+          </svg>
+        </span>
+        <span class="brand-word">ZEPHLIN</span>
+        <span class="brand-tag mono">®26</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-section="home">
+          <span class="mono nav-idx">01</span> Home
+        </a>
+        <a href="#about" class="nav-link" data-section="about">
+          <span class="mono nav-idx">02</span> About
+        </a>
+        <a href="#services" class="nav-link" data-section="services">
+          <span class="mono nav-idx">03</span> Services
+        </a>
+        <a href="#projects" class="nav-link" data-section="projects">
+          <span class="mono nav-idx">04</span> Projects
+        </a>
+        <a href="#contact" class="nav-link" data-section="contact">
+          <span class="mono nav-idx">05</span> Contact
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="availability-pill mono" title="Accepting new website development projects">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span class="availability-text">OPEN FOR PROJECTS</span>
+        </span>
+        <a href="#contact" class="btn-mini magnetic" data-cursor="BRIEF">
+          <span>START</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="fullscreenMenu">
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Architectural Index Menu (Mobile / Quick Navigation) -->
+  <div class="fullscreen-menu" id="fullscreenMenu" aria-hidden="true">
+    <div class="menu-bg-grid" aria-hidden="true"></div>
+    <div class="menu-inner">
+      <div class="menu-meta mono">
+        <span>// INDEX NAVIGATION</span>
+        <span id="menuClock">IST --:--:--</span>
+      </div>
+      <nav class="menu-links" aria-label="Mobile Navigation">
+        <a href="#home" class="menu-link"><span class="mono">01</span> Home</a>
+        <a href="#about" class="menu-link"><span class="mono">02</span> About Us</a>
+        <a href="#services" class="menu-link"><span class="mono">03</span> Services</a>
+        <a href="#projects" class="menu-link"><span class="mono">04</span> Our Projects</a>
+        <a href="#contact" class="menu-link"><span class="mono">05</span> Contact Us</a>
+      </nav>
+      <div class="menu-footer mono">
+        <div>hello@zephlin.tech</div>
+        <div>+91 98400 72190</div>
+        <div>BUILDING WORLDWIDE</div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ==========================================
+         01. HERO SECTION — DEEP OBSIDIAN FOUNDRY
+    =========================================== -->
+    <section id="home" class="hero section-dark" aria-label="ZEPHLIN Hero">
+      <!-- Interactive Drafting Canvas -->
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <!-- Architectural Hairline Grid -->
+      <div class="drafting-grid" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="hero-container">
+        <!-- Top Technical Metadata Bar -->
+        <div class="hero-meta-bar mono">
+          <div class="meta-group">
+            <span class="accent">//</span>
+            <span>DIGITAL FOUNDRY &amp; WEB ENGINEERING</span>
+          </div>
+          <div class="meta-group meta-coords">
+            <span>12.9716° N, 77.5946° E</span>
+            <span class="sep">|</span>
+            <span id="liveClock">IST 00:00:00</span>
+          </div>
+        </div>
+
+        <!-- Monumental Editorial Headline -->
+        <div class="hero-main">
+          <div class="hero-eyebrow mono">
+            <span class="accent-bar" aria-hidden="true"></span>
+            FOR BUSINESSES, STARTUPS, ENTREPRENEURS &amp; INDIVIDUALS
+          </div>
+
+          <h1 class="hero-title">
+            <span class="title-row">
+              <span class="word-reveal">WE BUILD</span>
+            </span>
+            <span class="title-row title-row-indent">
+              <em class="serif-accent word-reveal">Unusual</em>
+              <span class="word-reveal">WEB</span>
+            </span>
+            <span class="title-row title-row-bottom">
+              <span class="word-reveal">FLAGSHIPS</span>
+              <span class="hero-stamp" aria-hidden="true">
+                <svg viewBox="0 0 120 120" class="stamp-svg">
+                  <defs>
+                    <path id="stampCircle" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+                  </defs>
+                  <text class="stamp-text mono">
+                    <textPath href="#stampCircle" startOffset="0%">
+                      • ZEPHLIN STUDIO • EST. 2024 • WEB SYSTEMS
+                    </textPath>
+                  </text>
+                </svg>
+                <span class="stamp-core">Z</span>
+              </span>
+            </span>
+          </h1>
+
+          <!-- Bottom Hero Split -->
+          <div class="hero-bottom">
+            <p class="hero-lead">
+              <strong>ZEPHLIN</strong> is a technology company obsessed with turning bold ideas into fast, distinctive, conversion-driven websites — engineered from scratch with zero cookie-cutter templates.
+            </p>
+
+            <div class="hero-cta-cluster">
+              <a href="#contact" class="btn-primary magnetic" data-cursor="START">
+                <span>Launch Your Project</span>
+                <span class="btn-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a href="#projects" class="btn-ghost magnetic" data-cursor="VIEW">
+                <span>Explore Selected Work</span>
+                <span class="mono btn-count">[05]</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Spec Strip -->
+        <div class="hero-spec-strip mono">
+          <div class="spec-item">
+            <span class="spec-label">CORE FOCUS</span>
+            <span class="spec-val">Bespoke Web Dev &amp; UI Systems</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">SPEED TARGET</span>
+            <span class="spec-val">98+ Lighthouse Performance</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">TURNAROUND</span>
+            <span class="spec-val">10 Days – 6 Weeks</span>
+          </div>
+          <a href="#about" class="spec-scroll" aria-label="Scroll to About Us">
+            <span>SCROLL TO DISCOVER</span>
+            <span class="scroll-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kinetic Horizontal Marquee -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>BUSINESS WEBSITES</span><i class="m-dot">✦</i>
+        <span>E-COMMERCE PLATFORMS</span><i class="m-dot">✦</i>
+        <span>CREATIVE PORTFOLIOS</span><i class="m-dot">✦</i>
+        <span>HIGH-CONVERTING LANDING PAGES</span><i class="m-dot">✦</i>
+        <span>CUSTOM WEB APPLICATIONS</span><i class="m-dot">✦</i>
+        <span>REDESIGN &amp; MAINTENANCE</span><i class="m-dot">✦</i>
+        <span>BUSINESS WEBSITES</span><i class="m-dot">✦</i>
+        <span>E-COMMERCE PLATFORMS</span><i class="m-dot">✦</i>
+        <span>CREATIVE PORTFOLIOS</span><i class="m-dot">✦</i>
+        <span>HIGH-CONVERTING LANDING PAGES</span><i class="m-dot">✦</i>
+        <span>CUSTOM WEB APPLICATIONS</span><i class="m-dot">✦</i>
+        <span>REDESIGN &amp; MAINTENANCE</span><i class="m-dot">✦</i>
+      </div>
+    </div>
+
+    <!-- ==========================================
+         02. ABOUT US — WARM BONE ALABASTER
+    =========================================== -->
+    <section id="about" class="about section-light">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-tag mono">
+            <span class="accent">[02]</span> ABOUT ZEPHLIN
+          </div>
+          <div class="section-kicker mono">BUILT FOR DISTINCTIVENESS, NOT DEFAULTS</div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-manifesto reveal">
+            <h2 class="display-lg">
+              Ordinary websites get <em class="serif-accent">scrolled past</em>. We engineer digital architecture that <span class="underline-ink">commands attention</span>.
+            </h2>
+            <p class="body-lg">
+              At <strong>ZEPHLIN</strong>, we partner with ambitious businesses, fast-moving startups, independent entrepreneurs, and creators to craft websites that look unmistakably original and perform effortlessly across every device.
+            </p>
+            <p class="body-md muted-dark">
+              We reject bloated templates and recycled layouts. Every project starts on a clean drafting grid — pairing sharp editorial art direction, resilient front-end engineering, SEO-ready structure, and measurable business clarity so your website works as hard as you do.
+            </p>
+
+            <div class="audience-chips mono">
+              <span>// BUILT FOR:</span>
+              <div class="chip">Businesses</div>
+              <div class="chip">Startups</div>
+              <div class="chip">Entrepreneurs</div>
+              <div class="chip">Individuals</div>
+            </div>
+          </div>
+
+          <aside class="about-blueprint reveal">
+            <div class="blueprint-card">
+              <div class="blueprint-top mono">
+                <span>STUDIO TELEMETRY</span>
+                <span class="accent">LIVE SPEC</span>
+              </div>
+
+              <div class="stats-grid">
+                <div class="stat-cell">
+                  <div class="stat-number" data-count="5" data-suffix="">0</div>
+                  <div class="stat-label mono">LIVE WEBSITES SHIPPED</div>
+                </div>
+                <div class="stat-cell">
+                  <div class="stat-number" data-count="99" data-suffix="%">0</div>
+                  <div class="stat-label mono">CLIENT RETENTION</div>
+                </div>
+                <div class="stat-cell">
+                  <div class="stat-number" data-count="14" data-suffix="d">0</div>
+                  <div class="stat-label mono">AVG. LAUNCH SPRINT</div>
+                </div>
+                <div class="stat-cell">
+                  <div class="stat-number" data-count="98" data-suffix="+">0</div>
+                  <div class="stat-label mono">PERF. SCORE TARGET</div>
+                </div>
+              </div>
+
+              <div class="blueprint-note">
+                <div class="sparkline-header mono">
+                  <span class="note-tag">OUR STANDARD</span>
+                  <span class="live-signal"><i aria-hidden="true"></i> 99.98% LIVE</span>
+                </div>
+                <svg class="telemetry-sparkline" viewBox="0 0 280 42" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="sparkGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#FF4422" stop-opacity="0.35"/>
+                      <stop offset="100%" stop-color="#FF4422" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <path class="spark-area" d="M0,34 L28,28 L56,31 L84,18 L112,24 L140,12 L168,19 L196,9 L224,15 L252,7 L280,11 L280,42 L0,42 Z" fill="url(#sparkGrad)"/>
+                  <path class="spark-line" d="M0,34 L28,28 L56,31 L84,18 L112,24 L140,12 L168,19 L196,9 L224,15 L252,7 L280,11" fill="none" stroke="#FF4422" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle class="spark-dot" cx="280" cy="11" r="3.5" fill="#FF4422"/>
+                </svg>
+                <p>Clean semantic code, mobile-first precision, blazing load times, and ongoing post-launch reliability.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Interactive 4-Step Process Rail -->
+        <div class="process-section reveal">
+          <div class="process-header">
+            <h3 class="mono process-title">// HOW WE TURN YOUR IDEA INTO A LIVE WEBSITE</h3>
+            <span class="mono process-hint">Click any phase to inspect</span>
+          </div>
+
+          <div class="process-tabs" role="tablist" aria-label="ZEPHLIN Development Process">
+            <button class="process-tab active" role="tab" aria-selected="true" data-step="0">
+              <span class="mono step-num">01</span>
+              <span class="step-name">Discover &amp; Align</span>
+            </button>
+            <button class="process-tab" role="tab" aria-selected="false" data-step="1">
+              <span class="mono step-num">02</span>
+              <span class="step-name">Blueprint &amp; Design</span>
+            </button>
+            <button class="process-tab" role="tab" aria-selected="false" data-step="2">
+              <span class="mono step-num">03</span>
+              <span class="step-name">Engineer &amp; Test</span>
+            </button>
+            <button class="process-tab" role="tab" aria-selected="false" data-step="3">
+              <span class="mono step-num">04</span>
+              <span class="step-name">Launch &amp; Maintain</span>
+            </button>
+          </div>
+
+          <div class="process-panel" id="processPanel" role="tabpanel">
+            <div class="process-panel-left">
+              <span class="mono accent" id="procDuration">PHASE 01 — DAYS 1–2</span>
+              <h4 id="procHeading">Strategy, audience mapping &amp; sharp positioning</h4>
+              <p id="procCopy">We unpack your business goals, target audience, competitors, and required features. Together we define a clear site architecture and conversion journey before a single pixel is drawn.</p>
+            </div>
+            <div class="process-panel-right mono">
+              <div class="proc-deliverables-title">DELIVERABLES</div>
+              <ul id="procList">
+                <li>Project roadmap &amp; milestone plan</li>
+                <li>Information architecture &amp; sitemap</li>
+                <li>Technical stack recommendation</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         03. SERVICES — INTERACTIVE LEDGER (DARK)
+    =========================================== -->
+    <section id="services" class="services section-dark">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-tag mono">
+            <span class="accent">[03]</span> OUR SERVICES
+          </div>
+          <div class="section-kicker mono">06 SPECIALIZED CAPABILITIES</div>
+        </div>
+
+        <div class="services-intro reveal">
+          <h2 class="display-lg">
+            Engineered to <em class="serif-accent">launch</em>, convert, and scale.
+          </h2>
+          <p class="body-md muted-light">
+            From high-trust corporate websites to custom full-stack web applications — select any service below to inspect deliverables, timeline, and book it directly.
+          </p>
+        </div>
+
+        <div class="services-layout">
+          <!-- Interactive Accordion Ledger -->
+          <div class="services-ledger" id="servicesLedger">
+
+            <!-- 01 -->
+            <article class="service-row active" data-service-id="business" data-service-name="Business Website Development">
+              <button class="service-trigger" aria-expanded="true">
+                <span class="mono service-num">01</span>
+                <span class="service-name">Business Website Development</span>
+                <span class="mono service-time">2–3 WEEKS</span>
+                <span class="service-toggle-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="service-body">
+                <p>Authoritative multi-page websites tailored for companies, agencies, and service providers. Built to establish instant credibility, clarify your offerings, and turn visitors into qualified leads.</p>
+                <div class="service-meta-row">
+                  <div class="service-tags mono">
+                    <span>Custom UI/UX</span><span>SEO Ready</span><span>Mobile First</span><span>Lead Forms</span>
+                  </div>
+                  <button class="btn-inline book-service-btn" data-select-service="Business Website Development">
+                    <span>Book This Service</span> <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 02 -->
+            <article class="service-row" data-service-id="ecommerce" data-service-name="E-commerce Website Development">
+              <button class="service-trigger" aria-expanded="false">
+                <span class="mono service-num">02</span>
+                <span class="service-name">E-commerce Website Development</span>
+                <span class="mono service-time">3–5 WEEKS</span>
+                <span class="service-toggle-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="service-body">
+                <p>High-converting online storefronts designed for effortless product discovery, fast checkout flows, secure payment gateway integration, inventory management, and repeat purchases.</p>
+                <div class="service-meta-row">
+                  <div class="service-tags mono">
+                    <span>Product Catalog</span><span>Cart &amp; Checkout</span><span>Payments</span><span>Order Tracking</span>
+                  </div>
+                  <button class="btn-inline book-service-btn" data-select-service="E-commerce Website Development">
+                    <span>Book This Service</span> <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 03 -->
+            <article class="service-row" data-service-id="portfolio" data-service-name="Portfolio Website Development">
+              <button class="service-trigger" aria-expanded="false">
+                <span class="mono service-num">03</span>
+                <span class="service-name">Portfolio Website Development</span>
+                <span class="mono service-time">1–2 WEEKS</span>
+                <span class="service-toggle-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="service-body">
+                <p>Editorial, gallery-grade portfolio websites for founders, designers, developers, photographers, and creatives who want their work remembered long after the tab closes.</p>
+                <div class="service-meta-row">
+                  <div class="service-tags mono">
+                    <span>Case Studies</span><span>Motion Polish</span><span>Personal Brand</span><span>Fast Media</span>
+                  </div>
+                  <button class="btn-inline book-service-btn" data-select-service="Portfolio Website Development">
+                    <span>Book This Service</span> <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 04 -->
+            <article class="service-row" data-service-id="landing" data-service-name="Landing Page Development">
+              <button class="service-trigger" aria-expanded="false">
+                <span class="mono service-num">04</span>
+                <span class="service-name">Landing Page Development</span>
+                <span class="mono service-time">5–10 DAYS</span>
+                <span class="service-toggle-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="service-body">
+                <p>Laser-focused campaign, product launch, and startup waitlist pages architected for maximum conversion speed, clear storytelling, social proof, and analytics tracking.</p>
+                <div class="service-meta-row">
+                  <div class="service-tags mono">
+                    <span>High Conversion</span><span>Rapid Launch</span><span>A/B Ready</span><span>Analytics</span>
+                  </div>
+                  <button class="btn-inline book-service-btn" data-select-service="Landing Page Development">
+                    <span>Book This Service</span> <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 05 -->
+            <article class="service-row" data-service-id="webapp" data-service-name="Custom Web Application Development">
+              <button class="service-trigger" aria-expanded="false">
+                <span class="mono service-num">05</span>
+                <span class="service-name">Custom Web Application Development</span>
+                <span class="mono service-time">4–8 WEEKS</span>
+                <span class="service-toggle-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="service-body">
+                <p>Interactive SaaS dashboards, booking engines, client portals, and internal automation tools built with clean modular architecture, API integrations, and scalable performance.</p>
+                <div class="service-meta-row">
+                  <div class="service-tags mono">
+                    <span>Dashboards</span><span>Auth &amp; Roles</span><span>API Integration</span><span>Scalable</span>
+                  </div>
+                  <button class="btn-inline book-service-btn" data-select-service="Custom Web Application Development">
+                    <span>Book This Service</span> <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 06 -->
+            <article class="service-row" data-service-id="redesign" data-service-name="Website Redesign and Maintenance">
+              <button class="service-trigger" aria-expanded="false">
+                <span class="mono service-num">06</span>
+                <span class="service-name">Website Redesign and Maintenance</span>
+                <span class="mono service-time">ONGOING / 2W</span>
+                <span class="service-toggle-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="service-body">
+                <p>Transform outdated, slow, or underperforming websites into sleek modern digital flagships — backed by ongoing updates, security patches, speed tuning, and proactive support.</p>
+                <div class="service-meta-row">
+                  <div class="service-tags mono">
+                    <span>UI Overhaul</span><span>Speed Audits</span><span>Security Care</span><span>24/7 Support</span>
+                  </div>
+                  <button class="btn-inline book-service-btn" data-select-service="Website Redesign and Maintenance">
+                    <span>Book This Service</span> <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- Sticky Visual Schematic Preview Panel -->
+          <aside class="service-preview-wrap" aria-hidden="true">
+            <div class="service-preview-card" id="servicePreviewCard">
+              <div class="preview-header mono">
+                <span id="previewIndex">SPEC 01 / 06</span>
+                <span class="accent">ZEPHLIN LAB</span>
+              </div>
+              <div class="preview-image-box">
+                <img id="previewImage" src="assets/live-skyrovix.png" alt="Service preview" />
+                <div class="preview-corner corner-tl"></div>
+                <div class="preview-corner corner-br"></div>
+              </div>
+              <div class="preview-footer">
+                <div class="preview-title" id="previewTitle">Business Website Development</div>
+                <p class="mono preview-sub" id="previewSub">Architecture built to earn trust &amp; capture leads.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         04. OUR PROJECTS — EDITORIAL ARCHIVE (LIGHT)
+    =========================================== -->
+    <section id="projects" class="projects section-light">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-tag mono">
+            <span class="accent">[04]</span> OUR PROJECTS
+          </div>
+          <div class="section-kicker mono">SELECTED CASE STUDIES &amp; BUILDS</div>
+        </div>
+
+        <div class="projects-top reveal">
+          <h2 class="display-lg">
+            Proof over <em class="serif-accent">promises</em>.
+          </h2>
+
+          <div class="filter-bar mono" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all">ALL [05]</button>
+            <button class="filter-btn" data-filter="tech">TECH &amp; WEB</button>
+            <button class="filter-btn" data-filter="interior">INTERIOR</button>
+            <button class="filter-btn" data-filter="construction">CONSTRUCTION</button>
+          </div>
+        </div>
+
+        <!-- Asymmetric Staggered Project Grid (5 Real ZEPHLIN & Team Projects) -->
+        <div class="projects-grid" id="projectsGrid">
+
+          <!-- 01. Skyrovix -->
+          <article class="project-card span-7 reveal tilt-card" data-category="tech" data-project="skyrovix" data-cursor="CASE STUDY">
+            <div class="project-media has-browser-chrome">
+              <div class="browser-chrome mono">
+                <span class="bc-dots"><i></i><i></i><i></i></span>
+                <span class="bc-url">https://skyrovix.in</span>
+                <span class="bc-live">● LIVE</span>
+              </div>
+              <img src="assets/live-skyrovix.png" alt="Skyrovix live website screenshot — skyrovix.in" loading="lazy" />
+            </div>
+            <div class="project-info">
+              <div class="project-title-row">
+                <h3>Skyrovix</h3>
+                <a href="https://skyrovix.in" target="_blank" rel="noopener noreferrer" class="mono project-live-link" onclick="event.stopPropagation()">skyrovix.in ↗</a>
+              </div>
+              <p>Modern technology &amp; digital solutions platform crafted by our team with bold visual hierarchy, fast performance, and responsive precision.</p>
+              <div class="project-foot mono">
+                <span>Business &amp; Tech Website</span>
+                <span class="project-arrow">VIEW SPEC ↗</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02. Vinix -->
+          <article class="project-card span-5 reveal tilt-card" data-category="tech" data-project="vinix" data-cursor="CASE STUDY">
+            <div class="project-media has-browser-chrome">
+              <div class="browser-chrome mono">
+                <span class="bc-dots"><i></i><i></i><i></i></span>
+                <span class="bc-url">https://vinix.online</span>
+                <span class="bc-live">● LIVE</span>
+              </div>
+              <img src="assets/live-vinix.png" alt="Vinix live website screenshot — vinix.online" loading="lazy" />
+            </div>
+            <div class="project-info">
+              <div class="project-title-row">
+                <h3>Vinix</h3>
+                <a href="https://vinix.online" target="_blank" rel="noopener noreferrer" class="mono project-live-link" onclick="event.stopPropagation()">vinix.online ↗</a>
+              </div>
+              <p>Sleek, modern web platform engineered for sharp storytelling, smooth navigation, and seamless experience across desktop and mobile.</p>
+              <div class="project-foot mono">
+                <span>Custom Web Experience</span>
+                <span class="project-arrow">VIEW SPEC ↗</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03. YR Nova Tech -->
+          <article class="project-card span-4 reveal tilt-card" data-category="tech" data-project="yrnovatech" data-cursor="CASE STUDY">
+            <div class="project-media has-browser-chrome">
+              <div class="browser-chrome mono">
+                <span class="bc-dots"><i></i><i></i><i></i></span>
+                <span class="bc-url">https://yrnovatech.in</span>
+                <span class="bc-live">● LIVE</span>
+              </div>
+              <img src="assets/live-yrnovatech.png" alt="YR Nova Tech live website screenshot — yrnovatech.in" loading="lazy" />
+            </div>
+            <div class="project-info">
+              <div class="project-title-row">
+                <h3>YR Nova Tech</h3>
+                <a href="https://yrnovatech.in" target="_blank" rel="noopener noreferrer" class="mono project-live-link" onclick="event.stopPropagation()">yrnovatech.in ↗</a>
+              </div>
+              <p>Professional technology company website built to showcase services, technical authority, and clear client inquiry pathways.</p>
+              <div class="project-foot mono">
+                <span>Business Website Dev</span>
+                <span class="project-arrow">VIEW SPEC ↗</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04. Sastikeyan Interior -->
+          <article class="project-card span-4 reveal tilt-card" data-category="interior" data-project="sastikeyanInterior" data-cursor="CASE STUDY">
+            <div class="project-media has-browser-chrome">
+              <div class="browser-chrome mono">
+                <span class="bc-dots"><i></i><i></i><i></i></span>
+                <span class="bc-url">https://sastikeyaninterior.in</span>
+                <span class="bc-live">● LIVE</span>
+              </div>
+              <img src="assets/live-sastikeyan-interior.png" alt="Sastikeyan Interior live website screenshot — sastikeyaninterior.in" loading="lazy" />
+            </div>
+            <div class="project-info">
+              <div class="project-title-row">
+                <h3>Sastikeyan Interior</h3>
+                <a href="https://sastikeyaninterior.in" target="_blank" rel="noopener noreferrer" class="mono project-live-link" onclick="event.stopPropagation()">sastikeyaninterior.in ↗</a>
+              </div>
+              <p>Refined interior design studio flagship highlighting bespoke living spaces, modular kitchens, wardrobes, and turnkey interiors.</p>
+              <div class="project-foot mono">
+                <span>Portfolio &amp; Business Site</span>
+                <span class="project-arrow">VIEW SPEC ↗</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05. Sastikeyan Construction -->
+          <article class="project-card span-4 reveal tilt-card" data-category="construction" data-project="sastikeyanConstruction" data-cursor="CASE STUDY">
+            <div class="project-media has-browser-chrome">
+              <div class="browser-chrome mono">
+                <span class="bc-dots"><i></i><i></i><i></i></span>
+                <span class="bc-url">construction.sastikeyaninterior.in</span>
+                <span class="bc-live">● LIVE</span>
+              </div>
+              <img src="assets/live-sastikeyan-construction.png" alt="Sastikeyan Construction live website screenshot — construction.sastikeyaninterior.in" loading="lazy" />
+            </div>
+            <div class="project-info">
+              <div class="project-title-row">
+                <h3>Sastikeyan Construction</h3>
+                <a href="https://construction.sastikeyaninterior.in" target="_blank" rel="noopener noreferrer" class="mono project-live-link" onclick="event.stopPropagation()">construction…in ↗</a>
+              </div>
+              <p>Dedicated construction division website showcasing residential &amp; commercial civil works, project execution, and direct inquiry flow.</p>
+              <div class="project-foot mono">
+                <span>Business &amp; Subdomain Build</span>
+                <span class="project-arrow">VIEW SPEC ↗</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         05. CONTACT US — ARCHITECTURAL BRIEF CONSOLE
+    =========================================== -->
+    <section id="contact" class="contact section-dark">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-tag mono">
+            <span class="accent">[05]</span> CONTACT US
+          </div>
+          <div class="section-kicker mono">START YOUR WEBSITE BRIEF</div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Direct Coordinates & Info -->
+          <div class="contact-info reveal">
+            <h2 class="display-lg">
+              Ready to build something <em class="serif-accent">remarkable</em>?
+            </h2>
+            <p class="body-md muted-light">
+              Tell us about your project, goals, and timeline. Whether you need a business flagship, an e-commerce store, a creative portfolio, a high-converting landing page, or a custom web application — we respond within 24 business hours.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-row">
+                <span class="mono c-label">EMAIL</span>
+                <div class="c-value-wrap">
+                  <a href="mailto:hello@zephlin.tech" class="c-value">hello@zephlin.tech</a>
+                  <button type="button" class="copy-btn mono" data-copy="hello@zephlin.tech" aria-label="Copy email address">COPY</button>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="mono c-label">PHONE</span>
+                <div class="c-value-wrap">
+                  <a href="tel:+919840072190" class="c-value">+91 98400 72190</a>
+                  <button type="button" class="copy-btn mono" data-copy="+91 98400 72190" aria-label="Copy phone number">COPY</button>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="mono c-label">STUDIO HOURS</span>
+                <span class="c-value mono small">MON – SAT • 09:30 AM – 07:30 PM IST</span>
+              </div>
+              <div class="contact-row">
+                <span class="mono c-label">RESPONSE SLA</span>
+                <span class="c-value mono small accent-text">● TYPICALLY UNDER 4 HOURS</span>
+              </div>
+            </div>
+
+            <div class="how-to-reach mono">
+              <div class="reach-title">// HOW IT WORKS AFTER YOU SUBMIT</div>
+              <ol>
+                <li>We review your project requirements &amp; goals.</li>
+                <li>You receive a tailored scope, timeline &amp; transparent estimate.</li>
+                <li>We hop on a quick kickoff call and begin building.</li>
+              </ol>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Project Brief Form -->
+          <div class="contact-form-wrap reveal">
+            <form id="contactForm" class="brief-form" novalidate>
+              <div class="form-top-bar mono">
+                <span>PROJECT INQUIRY TERMINAL</span>
+                <span class="accent">SECURE BRIEF</span>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field-group">
+                  <label for="clientName" class="mono">FULL NAME <span class="req">*</span></label>
+                  <input type="text" id="clientName" name="name" placeholder="e.g. Karthik Sundaram" required autocomplete="name" />
+                  <span class="field-error" id="errName"></span>
+                </div>
+
+                <div class="field-group">
+                  <label for="clientEmail" class="mono">EMAIL ADDRESS <span class="req">*</span></label>
+                  <input type="email" id="clientEmail" name="email" placeholder="you@company.com" required autocomplete="email" />
+                  <span class="field-error" id="errEmail"></span>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field-group">
+                  <label for="clientPhone" class="mono">PHONE NUMBER <span class="req">*</span></label>
+                  <input type="tel" id="clientPhone" name="phone" placeholder="+91 98XXX XXXXX" required autocomplete="tel" />
+                  <span class="field-error" id="errPhone"></span>
+                </div>
+
+                <div class="field-group">
+                  <label for="projectType" class="mono">PROJECT TYPE <span class="req">*</span></label>
+                  <select id="projectType" name="projectType" required>
+                    <option value="" disabled selected>Select a service...</option>
+                    <option value="Business Website Development">Business Website Development</option>
+                    <option value="E-commerce Website Development">E-commerce Website Development</option>
+                    <option value="Portfolio Website Development">Portfolio Website Development</option>
+                    <option value="Landing Page Development">Landing Page Development</option>
+                    <option value="Custom Web Application Development">Custom Web Application Development</option>
+                    <option value="Website Redesign and Maintenance">Website Redesign and Maintenance</option>
+                    <option value="Other / Custom Scope">Other / Custom Scope</option>
+                  </select>
+                  <span class="field-error" id="errType"></span>
+                </div>
+              </div>
+
+              <!-- Quick Select Chips Synced with Select -->
+              <div class="quick-chips" aria-label="Quick project type selector">
+                <button type="button" class="q-chip mono" data-type="Business Website Development">Business</button>
+                <button type="button" class="q-chip mono" data-type="E-commerce Website Development">E-commerce</button>
+                <button type="button" class="q-chip mono" data-type="Portfolio Website Development">Portfolio</button>
+                <button type="button" class="q-chip mono" data-type="Landing Page Development">Landing Page</button>
+                <button type="button" class="q-chip mono" data-type="Custom Web Application Development">Web App</button>
+                <button type="button" class="q-chip mono" data-type="Website Redesign and Maintenance">Redesign</button>
+              </div>
+
+              <div class="field-group">
+                <div class="label-split">
+                  <label for="projectReq" class="mono">PROJECT REQUIREMENTS <span class="req">*</span></label>
+                  <span class="mono char-count" id="charCount">0 / 1000</span>
+                </div>
+                <textarea id="projectReq" name="requirements" rows="5" maxlength="1000" placeholder="Describe your business, goals, key features, design style references, and preferred launch timeline..." required></textarea>
+                <span class="field-error" id="errReq"></span>
+              </div>
+
+              <button type="submit" class="btn-submit magnetic" id="submitBtn" data-cursor="SEND">
+                <span class="btn-submit-text">Transmit Project Brief</span>
+                <span class="btn-submit-arrow" aria-hidden="true">↗</span>
+              </button>
+
+              <p class="form-footnote mono">
+                No spam, ever. Your brief goes straight to the ZEPHLIN engineering team.
+              </p>
+            </form>
+
+            <!-- Confirmation Receipt State -->
+            <div class="brief-receipt" id="briefReceipt" aria-live="polite" hidden>
+              <div class="receipt-head mono">
+                <span class="accent">● BRIEF RECEIVED</span>
+                <span id="receiptId">ZPH-2026-8421</span>
+              </div>
+              <h3 class="receipt-title">Thank you, <em class="serif-accent" id="receiptName">Client</em>.</h3>
+              <p class="receipt-copy">Your website development inquiry has been logged with ZEPHLIN. Our team will review your requirements and reach out shortly.</p>
+              <div class="receipt-summary mono" id="receiptSummary"></div>
+              <div class="receipt-actions">
+                <button type="button" class="btn-primary" id="copyReceiptBtn">Copy Brief Summary</button>
+                <button type="button" class="btn-ghost" id="newBriefBtn">Submit Another Inquiry</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       DRAMATIC ARCHITECTURAL FOOTER
+  =========================================== -->
+  <footer class="site-footer section-dark">
+    <div class="container">
+      <div class="footer-top mono">
+        <div class="footer-col">
+          <div class="f-heading">NAVIGATION</div>
+          <a href="#home">Home</a>
+          <a href="#about">About Us</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Our Projects</a>
+          <a href="#contact">Contact Us</a>
+        </div>
+        <div class="footer-col">
+          <div class="f-heading">CAPABILITIES</div>
+          <a href="#services">Business Websites</a>
+          <a href="#services">E-commerce Stores</a>
+          <a href="#services">Portfolios &amp; Landing Pages</a>
+          <a href="#services">Custom Web Applications</a>
+          <a href="#services">Redesign &amp; Maintenance</a>
+        </div>
+        <div class="footer-col">
+          <div class="f-heading">CONNECT</div>
+          <a href="mailto:hello@zephlin.tech">hello@zephlin.tech</a>
+          <a href="tel:+919840072190">+91 98400 72190</a>
+          <a href="#contact">Schedule Discovery Call ↗</a>
+        </div>
+        <div class="footer-col footer-back-top">
+          <button type="button" id="backToTop" class="back-top-btn magnetic" data-cursor="TOP" aria-label="Back to top">
+            <span>↑</span>
+            <small>TOP</small>
+          </button>
+        </div>
+      </div>
+
+      <!-- Oversized Edge-to-Edge Wordmark -->
+      <div class="footer-wordmark reveal-wordmark" id="footerWordmark" aria-hidden="true">ZEPHLIN</div>
+
+      <div class="footer-bottom mono">
+        <span>© 2026 ZEPHLIN TECHNOLOGIES. ALL RIGHTS RESERVED.</span>
+        <span>ENGINEERED WITH PRECISION — NO TEMPLATES.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Case Study Modal / Drawer -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close mono" id="modalClose" aria-label="Close case study">ESC / CLOSE ×</button>
+      <div class="modal-media" id="modalMedia"></div>
+      <div class="modal-body">
+        <div class="modal-meta mono" id="modalMeta"></div>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-desc" id="modalDesc"></p>
+
+        <div class="modal-grid">
+          <div>
+            <div class="mono m-label">THE CHALLENGE</div>
+            <p id="modalChallenge"></p>
+          </div>
+          <div>
+            <div class="mono m-label">OUR SOLUTION</div>
+            <p id="modalSolution"></p>
+          </div>
+        </div>
+
+        <div class="modal-footer-row">
+          <div class="modal-tags mono" id="modalTags"></div>
+          <div class="modal-actions">
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn-modal-live" id="modalLiveLink">
+              <span>Visit Live Site</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="#contact" class="btn-primary" id="modalBookBtn">
+              <span>Build Something Similar</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
