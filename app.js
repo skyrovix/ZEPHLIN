@@ -564,6 +564,28 @@
       tags: ['Live Site', 'Digital Platform', 'Performance', 'Team Build'],
       service: 'Custom Web Application Development',
     },
+    skyrocodex: {
+      meta: 'LIVE PROJECT • TECH ECOSYSTEM • SKYROCODEX.SKYROVIX.ONLINE',
+      title: 'SkyroCodex',
+      img: 'assets/live-skyrocodex.png',
+      url: 'https://skyrocodex.skyrovix.online',
+      desc: 'A specialized developer and technology platform built under the Skyrovix ecosystem to deliver fast, clean digital tooling and documentation experiences.',
+      challenge: 'Structuring a technical subdomain experience that loads rapidly, stays visually cohesive with Skyrovix, and feels effortless to navigate.',
+      solution: 'Built a focused, responsive web platform with crisp typography, streamlined navigation, and optimized asset delivery across desktop and mobile.',
+      tags: ['Live Site', 'Subdomain', 'Web App', 'Team Build'],
+      service: 'Custom Web Application Development',
+    },
+    skyrovixOnline: {
+      meta: 'LIVE PROJECT • DIGITAL PLATFORM • SKYROVIX.ONLINE',
+      title: 'Skyrovix Online',
+      img: 'assets/live-skyrovix-online.png',
+      url: 'https://skyrovix.online',
+      desc: 'Extended online digital hub powering the Skyrovix brand with clean modern architecture, fast loading speeds, and responsive cross-device UX.',
+      challenge: 'Creating a unified secondary web presence that reinforces the core brand while offering quick access to online initiatives and services.',
+      solution: 'Shipped a sleek, performance-tuned web experience with clear visual hierarchy, mobile-first responsiveness, and seamless outbound links.',
+      tags: ['Live Site', 'Digital Hub', 'Responsive UI', 'Team Build'],
+      service: 'Business Website Development',
+    },
     yrnovatech: {
       meta: 'LIVE PROJECT • TECH COMPANY • YRNOVATECH.IN',
       title: 'YR Nova Tech',
@@ -777,6 +799,13 @@
         $('#receiptName').textContent = name.split(' ')[0];
         $('#receiptSummary').textContent = lastSummaryText;
 
+        const emailReceiptBtn = $('#emailReceiptBtn');
+        if (emailReceiptBtn) {
+          const subject = encodeURIComponent(`[ZEPHLIN Brief ${refId}] ${type}`);
+          const body = encodeURIComponent(lastSummaryText);
+          emailReceiptBtn.href = `mailto:hello.zephlin@gmail.com?subject=${subject}&body=${body}`;
+        }
+
         contactForm.hidden = true;
         briefReceipt.hidden = false;
         submitBtn.disabled = false;
@@ -829,7 +858,7 @@
     const duration = 720;
 
     function tickLoader(now) {
-      const p = Math.min(1, (now - start) / duration);
+      const p = Math.max(0, Math.min(1, (now - start) / duration));
       const eased = 1 - Math.pow(1 - p, 3);
       progress = Math.round(eased * 100);
       if (loaderBar) loaderBar.style.width = `${progress}%`;
@@ -922,4 +951,26 @@
     );
     fwObs.observe(footerWordmark);
   }
+})();
+
+/* FAQ Accordion Toggle */
+(() => {
+  'use strict';
+  const faqItems = Array.from(document.querySelectorAll('.faq-item'));
+  faqItems.forEach((item) => {
+    const trigger = item.querySelector('.faq-trigger');
+    if (!trigger) return;
+    trigger.addEventListener('click', () => {
+      const wasActive = item.classList.contains('active');
+      faqItems.forEach((other) => {
+        other.classList.remove('active');
+        const btn = other.querySelector('.faq-trigger');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+      });
+      if (!wasActive) {
+        item.classList.add('active');
+        trigger.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
 })();

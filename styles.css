@@ -2665,3 +2665,314 @@ body.loader-waiting .word-reveal {
   object-position: top center;
   transition: transform 0.65s var(--ease-out);
 }
+
+/* ==========================================================================
+   LEADERSHIP TEAM SECTION (FOUNDED 2026)
+   ========================================================================== */
+
+.leadership-section {
+  margin-top: 4.5rem;
+  padding-top: 2.8rem;
+  border-top: 1px solid var(--line-light);
+}
+
+.leadership-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin-bottom: 2.2rem;
+}
+
+.leadership-kicker {
+  font-size: 0.74rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--text-muted-light);
+}
+
+.leadership-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 3vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+.leadership-badge {
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 0.42rem 0.85rem;
+  background: var(--ink);
+  color: var(--bone);
+  border-radius: 999px;
+  letter-spacing: 0.08em;
+}
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid var(--line-light);
+  background: #f8f6f2;
+}
+
+.leader-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.4rem;
+  padding: 1.65rem 1.45rem;
+  border-right: 1px solid var(--line-light);
+  transition: background 0.28s var(--ease-out), color 0.28s var(--ease-out), transform 0.28s var(--ease-out);
+}
+
+.leader-card:last-child {
+  border-right: none;
+}
+
+.leader-card:hover {
+  background: var(--ink);
+  color: var(--bone);
+}
+
+.leader-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.68rem;
+}
+
+.leader-idx {
+  color: var(--vermilion);
+  font-weight: 600;
+}
+
+.leader-role {
+  padding: 0.22rem 0.56rem;
+  border: 1px solid var(--line-light);
+  border-radius: 2px;
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  transition: border-color 0.25s ease, color 0.25s ease;
+}
+
+.leader-card:hover .leader-role {
+  border-color: var(--vermilion);
+  color: var(--vermilion);
+}
+
+.leader-name {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2vw, 1.85rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+}
+
+.leader-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--vermilion);
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--line-light);
+  transition: color 0.2s ease, border-color 0.2s ease;
+  word-break: break-all;
+}
+
+.leader-card:hover .leader-link {
+  border-top-color: var(--line-dark);
+  color: var(--bone);
+}
+
+.leader-link:hover {
+  color: var(--vermilion) !important;
+}
+
+.leader-link-static {
+  color: var(--text-muted-light);
+  opacity: 0.75;
+}
+
+.leader-card:hover .leader-link-static {
+  color: var(--text-muted-dark);
+}
+
+@media (max-width: 1080px) {
+  .leadership-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .leader-card:nth-child(2) {
+    border-right: none;
+  }
+  .leader-card:nth-child(1),
+  .leader-card:nth-child(2) {
+    border-bottom: 1px solid var(--line-light);
+  }
+}
+
+/* ==========================================================================
+   TECH STACK STRIP & FAQ ACCORDION
+   ========================================================================== */
+
+.stack-strip {
+  margin-top: 4.2rem;
+  padding: 2rem 0;
+  border-top: 1px solid var(--line-light);
+  border-bottom: 1px solid var(--line-light);
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.stack-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted-light);
+}
+
+.stack-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.stack-pills span {
+  padding: 0.48rem 0.92rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  border: 1px solid var(--line-light);
+  background: #f8f6f2;
+  color: var(--ink);
+  transition: background 0.22s ease, color 0.22s ease, border-color 0.22s ease, transform 0.22s var(--ease-out);
+}
+
+.stack-pills span:hover {
+  background: var(--ink);
+  color: var(--bone);
+  border-color: var(--ink);
+  transform: translateY(-2px);
+}
+
+.faq-section {
+  margin-top: 4.2rem;
+}
+
+.faq-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2.2rem;
+}
+
+.faq-kicker {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--text-muted-light);
+  margin-bottom: 0.45rem;
+}
+
+.faq-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 3vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+.faq-list {
+  border-top: 1px solid var(--line-light);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--line-light);
+}
+
+.faq-trigger {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 42px 1fr 28px;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.35rem 0.35rem;
+  text-align: left;
+  color: var(--ink);
+  transition: padding-left 0.25s var(--ease-out);
+}
+
+.faq-item:hover .faq-trigger,
+.faq-item.active .faq-trigger {
+  padding-left: 0.85rem;
+}
+
+.faq-idx {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--vermilion);
+}
+
+.faq-q {
+  font-family: var(--font-display);
+  font-size: clamp(1.06rem, 1.7vw, 1.32rem);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.faq-icon {
+  font-size: 1.35rem;
+  line-height: 1;
+  color: var(--vermilion);
+  text-align: right;
+  transition: transform 0.28s var(--ease-out);
+}
+
+.faq-item.active .faq-icon {
+  transform: rotate(45deg);
+}
+
+.faq-body {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 1rem 0 3.6rem;
+  opacity: 0;
+  transition: max-height 0.4s var(--ease-out), opacity 0.3s ease, padding-bottom 0.4s var(--ease-out);
+}
+
+.faq-item.active .faq-body {
+  max-height: 220px;
+  padding-bottom: 1.45rem;
+  opacity: 1;
+}
+
+.faq-body p {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--text-muted-light);
+  max-width: 70ch;
+}
+
+@media (max-width: 640px) {
+  .faq-body {
+    padding-left: 0.4rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .leadership-grid {
+    grid-template-columns: 1fr;
+  }
+  .leader-card {
+    border-right: none;
+    border-bottom: 1px solid var(--line-light);
+  }
+  .leader-card:last-child {
+    border-bottom: none;
+  }
+}
